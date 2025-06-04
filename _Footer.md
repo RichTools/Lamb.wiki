@@ -1,0 +1,1 @@
+Richard Coric &copy; 2025
